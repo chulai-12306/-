@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>图片字幕生成器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>图片字幕生成器</h1>
+        <div class="controls">
+            <div class="control-group">
+                <label for="imageLoader">选择文件:</label>
+                <input type="file" id="imageLoader" name="imageLoader"/>
+                <span id="fileName"></span>
+            </div>
+            <div class="control-group">
+                <label for="subtitleHeight">字幕高度(px):</label>
+                <input type="number" id="subtitleHeight" value="40">
+                <label for="fontSize">字体大小(px):</label>
+                <input type="number" id="fontSize" value="20">
+                <label for="fontColor">字体颜色:</label>
+                <input type="color" id="fontColor" value="#FFFFFF">
+                <label for="strokeColor">轮廓颜色:</label>
+                <input type="color" id="strokeColor" value="#000000">
+            </div>
+            <div class="control-group">
+                <textarea id="subtitleText" rows="4" placeholder="在此输入字幕，每行一条"></textarea>
+            </div>
+            <div class="control-group">
+                <button id="generateBtn">生成字幕图片</button>
+                <button id="saveBtn">保存图片</button>
+            </div>
+        </div>
+        <div class="preview">
+            <canvas id="canvas"></canvas>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
